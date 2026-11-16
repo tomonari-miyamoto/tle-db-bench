@@ -11,3 +11,10 @@ deploy/aws/.terraform/
 deploy/aws/*.tfstate
 deploy/aws/*.tfstate.*
 deploy/aws/terraform.tfvars
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
